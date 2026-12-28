@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.15.13](https://github.com/openssh-rust/openssh-sftp-client/compare/openssh-sftp-client-v0.15.12...openssh-sftp-client-v0.15.13) - 2026-12-28
+
+### Other
+
+- Bump taiki-e/install-action from 2.90.3 to 2.91.8 ([#237](https://github.com/openssh-rust/openssh-sftp-client/pull/237))
+- Bump taiki-e/install-action from 2.87.28 to 2.90.3 ([#220](https://github.com/openssh-rust/openssh-sftp-client/pull/220))
+
 ## [0.15.12](https://github.com/openssh-rust/openssh-sftp-client/compare/openssh-sftp-client-v0.15.11...openssh-sftp-client-v0.15.12) - 2026-11-04
 
 ### Fixed
